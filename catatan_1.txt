@@ -1,0 +1,21 @@
+perintah di bash
+ls (list)  yaitu untuk menampilkan folder dan file-file yang ada
+ls -a untuk menampilkan direktori yang hidden atau tersembunyi
+pwd (Print working directory) yaitu menampilkan path atau lokasi kita sedang menggunakan folder diterminal
+
+cd (change directory) cara pindah folder dari satu ke yang laincd
+jika ingin kembali kesebelumnya tinggal tekan perintahpw
+cd ..
+
+/c/Users/admin/AppData/Roaming/code
+di atas dinamakan absoulut path yaitu path atau folder yang langsung masuk ke folder tujuannya 
+
+di bash kalau ingin copy pencet ctrl+Insert kalau ingin paste Shift+Insert
+
+kalau masuk foldernya sudah jauh kamu mau kembali ke home tinggal tekan
+cd ~
+
+root directory dari bash yaitu kamu ketik cd / dan ketik ls maka itu akan muncul daftar listnya dari bash
+
+dinamakan Relatif Path kita kembali atau Change directory itu pakai seperti ini
+cd ../../ProgramData
